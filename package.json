@@ -1,0 +1,22 @@
+{
+  "name": "praktikum-web-mysql",
+  "version": "1.0.0",
+  "description": "Praktikum Pemrograman Web - E-Library (Express, MySQL, Joi, EJS, bcrypt, session)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "migrate": "node migrate.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "joi": "^18.3.2",
+    "mysql2": "^3.24.6"
+  }
+}
